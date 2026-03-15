@@ -1,0 +1,10 @@
+# 编译产物
+counter-manager
+counter-manager.exe
+
+# macOS
+.DS_Store
+
+# Go
+*.test
+*.out
